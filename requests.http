@@ -1,0 +1,22 @@
+### GET request to example server
+GET https://localhost:8080/test
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzZWN1cml0eSIsInVzZXJJZCI6Miwic3ViIjoibWF0aGV1cy5kaXNuZXlAZ21haWwuY29tIiwiZXhwIjoxNzc1ODQyMzI0LCJpYXQiOjE3NzU3NTU5MjR9.7KJTUkj-aPwX55AB_hdSpu437z3ncxW2rZ8adBVX2F0
+###
+
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "nome": "Matheus Faias",
+  "email": "matheus.disney@gmail.com",
+  "password": "bomba123"
+}
+
+###
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "email": "matheus.disney@gmail.com",
+  "password": "bomba123"
+}
